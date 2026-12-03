@@ -115,8 +115,9 @@ a:hover { color: var(--jd-red); }
 }
 
 .lab-mark__text {
-  height: 0.96rem;
+  height: 1.35rem;
   width: auto;
+  display: block;
 }
 
 .lab-mark--footer span {
@@ -979,7 +980,7 @@ a:hover { color: var(--jd-red); }
 
 /* Responsive */
 @media (max-width: 720px) {
-  .lab-mark__text { display: none; }
+  .lab-mark__text { height: 1.1rem; }
   .brand-sep { display: none; }
   .site-nav { gap: 0.3rem 0.85rem; font-size: 0.84rem; }
   .hero__title { max-width: none; }
