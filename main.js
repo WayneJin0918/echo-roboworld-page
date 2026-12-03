@@ -20,72 +20,33 @@
     revealNodes.forEach((node) => revealObserver.observe(node));
   }
 
-  // 2. Demo video interactions: featured in-view autoplay, hover preview, click for native controls
   const stages = document.querySelectorAll("[data-demo-stage]");
-  const activateDemo = (figure, video) => {
-    if (figure.classList.contains("is-active")) return;
-    figure.classList.add("is-active");
-    figure.classList.remove("is-previewing");
-    video.controls = true;
-    video.play().catch(() => {});
-  };
-
   stages.forEach((stage) => {
-    const figure = stage.closest(".demo");
     const video = stage.querySelector("video");
     const playBtn = stage.querySelector(".demo__play");
-    if (!figure || !video) return;
+    if (!video || !playBtn) return;
 
-    if (playBtn) {
-      playBtn.addEventListener("click", (event) => {
-        event.stopPropagation();
-        activateDemo(figure, video);
-        video.focus();
-      });
-    }
+    video.controls = false;
+    playBtn.hidden = false;
 
     stage.addEventListener("click", () => {
-      if (!figure.classList.contains("is-active")) {
-        activateDemo(figure, video);
-      }
+      if (video.controls) return;
+      video.controls = true;
+      playBtn.hidden = true;
+      video.focus();
+      video.play().catch(() => {});
     });
 
-    if (finePointer && !reducedMotion && video.dataset.autoplay !== "true") {
+    if (finePointer && !reducedMotion) {
       stage.addEventListener("mouseenter", () => {
-        if (figure.classList.contains("is-active")) return;
-        figure.classList.add("is-previewing");
-        video.play().catch(() => {});
+        if (!video.controls) video.play().catch(() => {});
       });
 
       stage.addEventListener("mouseleave", () => {
-        if (figure.classList.contains("is-active")) return;
-        figure.classList.remove("is-previewing");
-        video.pause();
+        if (!video.controls) video.pause();
       });
     }
   });
-
-  // Featured clip: autoplay muted while in viewport (unless reduced motion)
-  const autoplayVideos = document.querySelectorAll('video[data-autoplay="true"]');
-  if (autoplayVideos.length && !reducedMotion && "IntersectionObserver" in window) {
-    const playObserver = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          const video = entry.target;
-          const figure = video.closest(".demo");
-          if (!figure || figure.classList.contains("is-active")) return;
-          if (entry.isIntersecting) {
-            video.play().then(() => figure.classList.add("is-playing")).catch(() => {});
-          } else {
-            video.pause();
-            figure.classList.remove("is-playing");
-          }
-        });
-      },
-      { threshold: 0.25 }
-    );
-    autoplayVideos.forEach((video) => playObserver.observe(video));
-  }
 
   // 3. Active section nav highlight
   const navLinks = Array.from(document.querySelectorAll('.site-nav a[href^="#"]'));

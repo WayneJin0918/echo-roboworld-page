@@ -16,8 +16,8 @@
   <header class="site-header">
     <div class="site-header__inner">
       <div class="brand-row">
-        <a class="jd-mark" href="https://www.jd.com/" target="_blank" rel="noopener noreferrer" aria-label="JD">
-          <img src="assets/logos/jd.png" alt="JD" width="72" height="21" />
+        <a class="jd-mark" href="https://research.joyai.com" target="_blank" rel="noopener noreferrer" aria-label="Joy Future Academy / 京东探索研究院">
+          <img src="assets/logos/jd-dog.png" alt="" width="80" height="80" />
         </a>
         <span class="brand-sep" aria-hidden="true"></span>
         <a class="lab-mark" href="https://mmlab.hk/" target="_blank" rel="noopener noreferrer" aria-label="HKU-MMLab">
@@ -46,7 +46,7 @@
         <div class="hero__cta">
           <a class="btn btn--primary" href="https://github.com/WayneJin0918/Echo-RoboWorld">Code</a>
           <a class="btn" href="#cite">Paper</a>
-          <a class="btn" href="#results">ERWBench</a>
+          <a class="btn" href="#erwbench">ERWBench</a>
         </div>
       </div>
       <div class="hero__visual" aria-hidden="true">
@@ -57,138 +57,141 @@
     <section class="section section--demos" id="demos">
       <div class="section__head">
         <p class="kicker"><span class="kicker__num">01</span> Demos</p>
-        <h2>Action-conditioned rollouts</h2>
-        <p class="section__lede">
-          Open-loop rollouts steered by synchronized end-effector targets across three real-robot embodiments and three RoboTwin manipulation tasks.
-        </p>
+        <h2>Robot rollouts and human egocentric video</h2>
+        <p class="section__lede">Hover to preview. Click or tap for playback controls.</p>
       </div>
 
-      <div class="demo-group">
+      <section class="demo-group" aria-labelledby="demos-real">
         <div class="demo-group__bar">
-          <span class="demo-group__title">Real-Robot Embodiments</span>
-          <span class="demo-group__meta">Head-camera · 832 × 480 · Hover to preview, click for controls</span>
+          <h3 class="demo-group__title" id="demos-real">Real-Robot Embodiments</h3>
+          <span class="demo-group__meta">End-effector conditioning</span>
         </div>
-
-        <figure class="demo demo--featured reveal">
-          <div class="demo__stage" data-demo-stage>
-            <video class="demo__video" playsinline muted loop preload="metadata" data-autoplay="true" poster="assets/posters/agibot.webp" width="832" height="480">
-              <source src="assets/videos/agibot.mp4" type="video/mp4" />
-            </video>
-            <button type="button" class="demo__play" aria-label="Play AgiBot real-robot rollout with controls">
-              <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M4 2.5L13.5 8 4 13.5V2.5Z" fill="currentColor" /></svg>
-            </button>
-          </div>
-          <figcaption class="demo__caption demo__caption--featured">
-            <div class="demo__id">
-              <span class="demo__index">01</span>
-              <span class="demo__name">AgiBot</span>
-            </div>
-            <p class="demo__desc">Featured real-robot bimanual rollout conditioned on projected head-camera end-effector trajectories.</p>
-            <span class="demo__tag">Real robot</span>
-          </figcaption>
-        </figure>
-
-        <div class="demo-pair">
-          <figure class="demo demo--clip reveal" style="--delay: 70ms">
+        <div class="demo-grid">
+          <figure class="demo">
             <div class="demo__stage" data-demo-stage>
-              <video class="demo__video" playsinline muted loop preload="metadata" poster="assets/posters/robocoin.webp" width="832" height="480">
-                <source src="assets/videos/robocoin.mp4" type="video/mp4" />
-              </video>
-              <button type="button" class="demo__play" aria-label="Play RoboCOIN real-robot rollout with controls">
-                <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M4 2.5L13.5 8 4 13.5V2.5Z" fill="currentColor" /></svg>
-              </button>
+              <video class="demo__video" src="assets/videos/agibot.mp4" poster="assets/posters/agibot.webp" width="416" height="240" preload="none" playsinline muted loop controls></video>
+              <button type="button" class="demo__play" aria-label="Play AgiBot 01" hidden></button>
             </div>
-            <figcaption class="demo__caption">
-              <div class="demo__id">
-                <span class="demo__index">02</span>
-                <span class="demo__name">RoboCOIN</span>
-              </div>
-              <span class="demo__tag">Real robot</span>
-            </figcaption>
+            <figcaption class="demo__caption"><span class="demo__name">AgiBot 01</span><span class="demo__tag">Real</span></figcaption>
           </figure>
-
-          <figure class="demo demo--clip reveal" style="--delay: 140ms">
+          <figure class="demo">
             <div class="demo__stage" data-demo-stage>
-              <video class="demo__video" playsinline muted loop preload="metadata" poster="assets/posters/galaxea.webp" width="832" height="480">
-                <source src="assets/videos/galaxea.mp4" type="video/mp4" />
-              </video>
-              <button type="button" class="demo__play" aria-label="Play Galaxea real-robot rollout with controls">
-                <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M4 2.5L13.5 8 4 13.5V2.5Z" fill="currentColor" /></svg>
-              </button>
+              <video class="demo__video" src="assets/videos/agibot_2.mp4" poster="assets/posters/agibot_2.webp" width="416" height="240" preload="none" playsinline muted loop controls></video>
+              <button type="button" class="demo__play" aria-label="Play AgiBot 02" hidden></button>
             </div>
-            <figcaption class="demo__caption">
-              <div class="demo__id">
-                <span class="demo__index">03</span>
-                <span class="demo__name">Galaxea</span>
-              </div>
-              <span class="demo__tag">Real robot</span>
-            </figcaption>
+            <figcaption class="demo__caption"><span class="demo__name">AgiBot 02</span><span class="demo__tag">Real</span></figcaption>
+          </figure>
+          <figure class="demo">
+            <div class="demo__stage" data-demo-stage>
+              <video class="demo__video" src="assets/videos/robocoin.mp4" poster="assets/posters/robocoin.webp" width="416" height="240" preload="none" playsinline muted loop controls></video>
+              <button type="button" class="demo__play" aria-label="Play RoboCOIN 01" hidden></button>
+            </div>
+            <figcaption class="demo__caption"><span class="demo__name">RoboCOIN 01</span><span class="demo__tag">Real</span></figcaption>
+          </figure>
+          <figure class="demo">
+            <div class="demo__stage" data-demo-stage>
+              <video class="demo__video" src="assets/videos/robocoin_2.mp4" poster="assets/posters/robocoin_2.webp" width="416" height="240" preload="none" playsinline muted loop controls></video>
+              <button type="button" class="demo__play" aria-label="Play RoboCOIN 02" hidden></button>
+            </div>
+            <figcaption class="demo__caption"><span class="demo__name">RoboCOIN 02</span><span class="demo__tag">Real</span></figcaption>
+          </figure>
+          <figure class="demo">
+            <div class="demo__stage" data-demo-stage>
+              <video class="demo__video" src="assets/videos/galaxea.mp4" poster="assets/posters/galaxea.webp" width="416" height="240" preload="none" playsinline muted loop controls></video>
+              <button type="button" class="demo__play" aria-label="Play Galaxea" hidden></button>
+            </div>
+            <figcaption class="demo__caption"><span class="demo__name">Galaxea</span><span class="demo__tag">Real</span></figcaption>
           </figure>
         </div>
-      </div>
+      </section>
 
-      <div class="demo-group demo-group--sim">
+      <section class="demo-group" aria-labelledby="demos-sim">
         <div class="demo-group__bar">
-          <span class="demo-group__title">RoboTwin Simulation</span>
-          <span class="demo-group__meta">Bimanual manipulation benchmarks</span>
+          <h3 class="demo-group__title" id="demos-sim">RoboTwin Simulation</h3>
+          <span class="demo-group__meta">End-effector conditioning</span>
         </div>
-
-        <div class="demo-strip">
-          <figure class="demo demo--clip demo--compact reveal" style="--delay: 40ms">
+        <div class="demo-grid">
+          <figure class="demo">
             <div class="demo__stage" data-demo-stage>
-              <video class="demo__video" playsinline muted loop preload="metadata" poster="assets/posters/pick_bottles.webp" width="832" height="480">
-                <source src="assets/videos/pick_bottles.mp4" type="video/mp4" />
-              </video>
-              <button type="button" class="demo__play" aria-label="Play Pick dual bottles simulation rollout with controls">
-                <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path d="M4 2.5L13.5 8 4 13.5V2.5Z" fill="currentColor" /></svg>
-              </button>
+              <video class="demo__video" src="assets/videos/pick_bottles.mp4" poster="assets/posters/pick_bottles.webp" width="416" height="240" preload="none" playsinline muted loop controls></video>
+              <button type="button" class="demo__play" aria-label="Play Pick dual bottles" hidden></button>
             </div>
-            <figcaption class="demo__caption">
-              <div class="demo__id">
-                <span class="demo__index">04</span>
-                <span class="demo__name">Pick dual bottles</span>
-              </div>
-              <span class="demo__tag">Sim</span>
-            </figcaption>
+            <figcaption class="demo__caption"><span class="demo__name">Pick dual bottles</span><span class="demo__tag">Sim</span></figcaption>
           </figure>
-
-          <figure class="demo demo--clip demo--compact reveal" style="--delay: 110ms">
+          <figure class="demo">
             <div class="demo__stage" data-demo-stage>
-              <video class="demo__video" playsinline muted loop preload="metadata" poster="assets/posters/place_shoes.webp" width="832" height="480">
-                <source src="assets/videos/place_shoes.mp4" type="video/mp4" />
-              </video>
-              <button type="button" class="demo__play" aria-label="Play Place dual shoes simulation rollout with controls">
-                <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path d="M4 2.5L13.5 8 4 13.5V2.5Z" fill="currentColor" /></svg>
-              </button>
+              <video class="demo__video" src="assets/videos/place_shoes.mp4" poster="assets/posters/place_shoes.webp" width="416" height="240" preload="none" playsinline muted loop controls></video>
+              <button type="button" class="demo__play" aria-label="Play Place dual shoes" hidden></button>
             </div>
-            <figcaption class="demo__caption">
-              <div class="demo__id">
-                <span class="demo__index">05</span>
-                <span class="demo__name">Place dual shoes</span>
-              </div>
-              <span class="demo__tag">Sim</span>
-            </figcaption>
+            <figcaption class="demo__caption"><span class="demo__name">Place dual shoes</span><span class="demo__tag">Sim</span></figcaption>
           </figure>
-
-          <figure class="demo demo--clip demo--compact reveal" style="--delay: 180ms">
+          <figure class="demo">
             <div class="demo__stage" data-demo-stage>
-              <video class="demo__video" playsinline muted loop preload="metadata" poster="assets/posters/stack_blocks.webp" width="832" height="480">
-                <source src="assets/videos/stack_blocks.mp4" type="video/mp4" />
-              </video>
-              <button type="button" class="demo__play" aria-label="Play Stack blocks simulation rollout with controls">
-                <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path d="M4 2.5L13.5 8 4 13.5V2.5Z" fill="currentColor" /></svg>
-              </button>
+              <video class="demo__video" src="assets/videos/handover_mic.mp4" poster="assets/posters/handover_mic.webp" width="416" height="240" preload="none" playsinline muted loop controls></video>
+              <button type="button" class="demo__play" aria-label="Play Handover mic" hidden></button>
             </div>
-            <figcaption class="demo__caption">
-              <div class="demo__id">
-                <span class="demo__index">06</span>
-                <span class="demo__name">Stack blocks</span>
-              </div>
-              <span class="demo__tag">Sim</span>
-            </figcaption>
+            <figcaption class="demo__caption"><span class="demo__name">Handover mic</span><span class="demo__tag">Sim</span></figcaption>
+          </figure>
+          <figure class="demo">
+            <div class="demo__stage" data-demo-stage>
+              <video class="demo__video" src="assets/videos/blocks_ranking.mp4" poster="assets/posters/blocks_ranking.webp" width="416" height="240" preload="none" playsinline muted loop controls></video>
+              <button type="button" class="demo__play" aria-label="Play Blocks ranking" hidden></button>
+            </div>
+            <figcaption class="demo__caption"><span class="demo__name">Blocks ranking</span><span class="demo__tag">Sim</span></figcaption>
+          </figure>
+          <figure class="demo">
+            <div class="demo__stage" data-demo-stage>
+              <video class="demo__video" src="assets/videos/stack_blocks.mp4" poster="assets/posters/stack_blocks.webp" width="416" height="240" preload="none" playsinline muted loop controls></video>
+              <button type="button" class="demo__play" aria-label="Play Stack blocks" hidden></button>
+            </div>
+            <figcaption class="demo__caption"><span class="demo__name">Stack blocks</span><span class="demo__tag">Sim</span></figcaption>
           </figure>
         </div>
-      </div>
+      </section>
+
+      <section class="demo-group" aria-labelledby="demos-ego">
+        <div class="demo-group__bar">
+          <h3 class="demo-group__title" id="demos-ego">Human Egocentric</h3>
+          <span class="demo-group__meta">Out of domain · Image + text, no EEF</span>
+        </div>
+        <div class="demo-grid">
+          <figure class="demo">
+            <div class="demo__stage" data-demo-stage>
+              <video class="demo__video" src="assets/videos/egoverse_52.mp4" poster="assets/posters/egoverse_52.webp" width="416" height="240" preload="none" playsinline muted loop controls></video>
+              <button type="button" class="demo__play" aria-label="Play EgoVerse 52" hidden></button>
+            </div>
+            <figcaption class="demo__caption"><span class="demo__name">EgoVerse 52</span><span class="demo__tag">Ego</span></figcaption>
+          </figure>
+          <figure class="demo">
+            <div class="demo__stage" data-demo-stage>
+              <video class="demo__video" src="assets/videos/egoverse_55.mp4" poster="assets/posters/egoverse_55.webp" width="416" height="240" preload="none" playsinline muted loop controls></video>
+              <button type="button" class="demo__play" aria-label="Play EgoVerse 55" hidden></button>
+            </div>
+            <figcaption class="demo__caption"><span class="demo__name">EgoVerse 55</span><span class="demo__tag">Ego</span></figcaption>
+          </figure>
+          <figure class="demo">
+            <div class="demo__stage" data-demo-stage>
+              <video class="demo__video" src="assets/videos/ego4d_13.mp4" poster="assets/posters/ego4d_13.webp" width="416" height="240" preload="none" playsinline muted loop controls></video>
+              <button type="button" class="demo__play" aria-label="Play Ego4D 13" hidden></button>
+            </div>
+            <figcaption class="demo__caption"><span class="demo__name">Ego4D 13</span><span class="demo__tag">Ego</span></figcaption>
+          </figure>
+          <figure class="demo">
+            <div class="demo__stage" data-demo-stage>
+              <video class="demo__video" src="assets/videos/ego4d_11.mp4" poster="assets/posters/ego4d_11.webp" width="416" height="240" preload="none" playsinline muted loop controls></video>
+              <button type="button" class="demo__play" aria-label="Play Ego4D 11" hidden></button>
+            </div>
+            <figcaption class="demo__caption"><span class="demo__name">Ego4D 11</span><span class="demo__tag">Ego</span></figcaption>
+          </figure>
+          <figure class="demo">
+            <div class="demo__stage" data-demo-stage>
+              <video class="demo__video" src="assets/videos/action100m_69.mp4" poster="assets/posters/action100m_69.webp" width="416" height="240" preload="none" playsinline muted loop controls></video>
+              <button type="button" class="demo__play" aria-label="Play Action100M 69" hidden></button>
+            </div>
+            <figcaption class="demo__caption"><span class="demo__name">Action100M 69</span><span class="demo__tag">Ego</span></figcaption>
+          </figure>
+        </div>
+      </section>
     </section>
 
     <section class="section" id="overview">
@@ -236,79 +239,186 @@
         <p class="kicker"><span class="kicker__num">04</span> Results</p>
         <h2>Quality, fidelity, and data scaling</h2>
         <p class="section__lede">
-          On shared WorldArena scenes, Echo-RoboWorld improves aesthetic quality and lowers FID/FVD versus open I2V references, and raises matched AgiBot future-frame PSNR by 1.36 dB over the untuned backbone. Scaling audited windows from 10k to 982k cuts held-out action loss from 0.02561 to 0.00781.
+          Matched AgiBot futures gain 1.36 dB in PSNR. At a fixed training budget, more audited windows cut held-out action loss by 69.5%.
         </p>
       </div>
 
-      <div class="board reveal">
-        <div class="board__head">
-          <p class="board__label">ERWBench Leaderboard</p>
-          <span class="board__sub">Overall score (higher is better)</span>
+      <div class="result-grid">
+        <figure class="result-card" aria-labelledby="fidelity-title">
+          <figcaption class="result-card__head">
+            <p class="result-card__eyebrow">Fig. 4</p>
+            <h3 class="result-card__title" id="fidelity-title">Matched fidelity</h3>
+            <p class="result-card__sub">Future-frame reconstruction on 12 matched AgiBot examples.</p>
+          </figcaption>
+          <div class="fidelity-legend" aria-hidden="true">
+            <span>Untuned FL2VA</span>
+            <span>Echo-RoboWorld</span>
+          </div>
+          <div class="fidelity-grid">
+            <div class="fidelity-metric">
+              <h4>PSNR ↑ <small>dB</small></h4>
+              <div class="fidelity-bar" style="--value: 81%"><span class="sr-only">Untuned FL2VA: </span>14.58</div>
+              <div class="fidelity-bar fidelity-bar--ours" style="--value: 88.56%"><span class="sr-only">Echo-RoboWorld: </span>15.94</div>
+            </div>
+            <div class="fidelity-metric">
+              <h4>SSIM ↑</h4>
+              <div class="fidelity-bar" style="--value: 59.82%"><span class="sr-only">Untuned FL2VA: </span>0.5982</div>
+              <div class="fidelity-bar fidelity-bar--ours" style="--value: 70.70%"><span class="sr-only">Echo-RoboWorld: </span>0.7070</div>
+            </div>
+            <div class="fidelity-metric">
+              <h4>LPIPS ↓</h4>
+              <div class="fidelity-bar" style="--value: 88.73%"><span class="sr-only">Untuned FL2VA: </span>0.2662</div>
+              <div class="fidelity-bar fidelity-bar--ours" style="--value: 67.17%"><span class="sr-only">Echo-RoboWorld: </span>0.2015</div>
+            </div>
+          </div>
+        </figure>
+
+        <figure class="result-card" aria-labelledby="scaling-title">
+          <figcaption class="result-card__head">
+            <p class="result-card__eyebrow">Fig. 5</p>
+            <h3 class="result-card__title" id="scaling-title">Scaling audited windows</h3>
+            <p class="result-card__sub">Mixture-H continuation at 32,768 updates.</p>
+          </figcaption>
+          <div class="scaling-chart" role="img" aria-label="Held-out action loss by distinct audited window count, on a log x-axis: 10,000, 0.02561; 30,000, 0.01770; 100,000, 0.01038; 300,000, 0.00812; 982,430, 0.00781.">
+            <div class="scaling-chart__y-title">Held-out action loss</div>
+            <div class="scaling-chart__y">
+              <span style="--y: 0%">0.030</span>
+              <span style="--y: 20%">0.025</span>
+              <span style="--y: 40%">0.020</span>
+              <span style="--y: 60%">0.015</span>
+              <span style="--y: 80%">0.010</span>
+              <span style="--y: 100%">0.005</span>
+            </div>
+            <div class="scaling-chart__plot">
+              <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+                <path class="scaling-chart__grid" d="M0 0H100 M0 20H100 M0 40H100 M0 60H100 M0 80H100" />
+                <path class="scaling-chart__axis" d="M0 0V100H100" />
+                <path class="scaling-chart__line" d="M0 17.56L23.948 49.20 50.193 78.48 74.141 87.52 100 88.76" />
+              </svg>
+              <span class="scaling-chart__point" style="--x: 0%; --y: 17.56%"><span class="scaling-chart__value">0.02561</span></span>
+              <span class="scaling-chart__point" style="--x: 23.948%; --y: 49.20%"></span>
+              <span class="scaling-chart__point" style="--x: 50.193%; --y: 78.48%"></span>
+              <span class="scaling-chart__point" style="--x: 74.141%; --y: 87.52%"></span>
+              <span class="scaling-chart__point" style="--x: 100%; --y: 88.76%"><span class="scaling-chart__value scaling-chart__value--end">0.00781</span></span>
+            </div>
+            <div class="scaling-chart__x">
+              <span style="--x: 0%">10k</span>
+              <span style="--x: 23.948%">30k</span>
+              <span style="--x: 50.193%">100k</span>
+              <span style="--x: 74.141%">300k</span>
+              <span style="--x: 100%">982k</span>
+            </div>
+            <div class="scaling-chart__x-title">Distinct audited windows (log scale)</div>
+          </div>
+        </figure>
+      </div>
+
+      <section class="result-card board board--worldarena" aria-labelledby="worldarena-title">
+        <div class="result-card__head">
+          <p class="result-card__eyebrow">Open I2V comparison</p>
+          <h3 class="result-card__title" id="worldarena-title">WorldArena Track-1</h3>
+          <p class="result-card__sub">Eight shared scenes · Paired futures from 0.1 to 2.4 s</p>
         </div>
-        <table>
+        <div class="board__scroll" role="region" aria-labelledby="worldarena-title" tabindex="0">
+          <table aria-labelledby="worldarena-title" aria-describedby="worldarena-note">
+            <thead>
+              <tr>
+                <th class="col-model" scope="col">Model</th>
+                <th class="col-score" scope="col">IQ ↑</th>
+                <th class="col-score" scope="col">AQ ↑</th>
+                <th class="col-score" scope="col">JEPA ↑</th>
+                <th class="col-score" scope="col">Dyn ↑</th>
+                <th class="col-score" scope="col">LPIPS ↓</th>
+                <th class="col-score" scope="col">FID ↓</th>
+                <th class="col-score" scope="col">FVD ↓</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th class="col-model" scope="row" title="Wan2.2-TI2V-5B">Wan2.2</th>
+                <td>0.4248</td><td>0.3272</td><td>0.2002</td><td>0.4919</td><td><strong>0.3130</strong></td><td>199.9</td><td>1443</td>
+              </tr>
+              <tr>
+                <th class="col-model" scope="row" title="CogVideoX-5b-I2V">CogVideoX</th>
+                <td><strong>0.5545</strong></td><td>0.4036</td><td>0.2147</td><td>0.4183</td><td>0.4182</td><td>228.1</td><td>1995</td>
+              </tr>
+              <tr>
+                <th class="col-model" scope="row">Open-Sora-v2</th>
+                <td>0.4650</td><td>0.3693</td><td>0.1391</td><td>0.3910</td><td>0.3987</td><td>263.2</td><td>1708</td>
+              </tr>
+              <tr>
+                <th class="col-model" scope="row">LTX-Video</th>
+                <td>0.2955</td><td>0.3169</td><td>0.1586</td><td><strong>0.5124</strong></td><td>0.3519</td><td>228.9</td><td>1858</td>
+              </tr>
+              <tr>
+                <th class="col-model" scope="row" title="LingBot-30B-A3B">LingBot</th>
+                <td>0.3273</td><td>0.2274</td><td>0.0021</td><td>0.1244</td><td>0.4505</td><td>472.2</td><td>1894</td>
+              </tr>
+              <tr class="is-ours">
+                <th class="col-model" scope="row">Echo-RoboWorld</th>
+                <td>0.5511</td><td><strong>0.4342</strong></td><td><strong>0.3204</strong></td><td>0.5055</td><td>0.3806</td><td><strong>197.1</strong></td><td><strong>1397</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="board__note" id="worldarena-note"><strong>Bold:</strong> best in each column. All models use image + text; Echo-RoboWorld also uses EEF.</p>
+        <p class="board__scroll-hint">Scroll for all metrics →</p>
+      </section>
+
+      <section class="result-card board board--erwbench" id="erwbench" aria-labelledby="erwbench-title">
+        <div class="result-card__head">
+          <p class="result-card__eyebrow">Visual RSI · Matched 5 s</p>
+          <h3 class="result-card__title" id="erwbench-title">ERWBench Overall</h3>
+        </div>
+        <table aria-labelledby="erwbench-title">
           <thead>
             <tr>
-              <th class="col-rank">Rank</th>
-              <th class="col-model">Model</th>
+              <th class="col-rank" scope="col">Rank</th>
+              <th class="col-model" scope="col">Model</th>
               <th class="col-bar" aria-hidden="true"></th>
-              <th class="col-score">Overall ↑</th>
+              <th class="col-score" scope="col">Overall ↑</th>
             </tr>
           </thead>
           <tbody>
             <tr class="is-ours" style="--bar: 100%">
               <td class="col-rank">01</td>
-              <td class="col-model">Echo-RoboWorld</td>
+              <th class="col-model" scope="row">Echo-RoboWorld</th>
               <td class="col-bar" aria-hidden="true"><span class="bar"><span class="bar__fill"></span></span></td>
               <td class="col-score">75.32</td>
             </tr>
             <tr style="--bar: 95%">
               <td class="col-rank">02</td>
-              <td class="col-model">Cosmos 3 Nano</td>
+              <th class="col-model" scope="row">Cosmos 3 Nano</th>
               <td class="col-bar" aria-hidden="true"><span class="bar"><span class="bar__fill"></span></span></td>
               <td class="col-score">71.55</td>
             </tr>
             <tr style="--bar: 78.1%">
               <td class="col-rank">03</td>
-              <td class="col-model">DreamDojo</td>
+              <th class="col-model" scope="row">DreamDojo</th>
               <td class="col-bar" aria-hidden="true"><span class="bar"><span class="bar__fill"></span></span></td>
               <td class="col-score">58.79</td>
             </tr>
             <tr style="--bar: 76.5%">
               <td class="col-rank">04</td>
-              <td class="col-model">LingBot-Video</td>
+              <th class="col-model" scope="row">LingBot-Video</th>
               <td class="col-bar" aria-hidden="true"><span class="bar"><span class="bar__fill"></span></span></td>
               <td class="col-score">57.62</td>
             </tr>
             <tr style="--bar: 75.9%">
               <td class="col-rank">05</td>
-              <td class="col-model">Ctrl-World</td>
+              <th class="col-model" scope="row">Ctrl-World</th>
               <td class="col-bar" aria-hidden="true"><span class="bar"><span class="bar__fill"></span></span></td>
               <td class="col-score">57.17</td>
             </tr>
             <tr style="--bar: 59.5%">
               <td class="col-rank">06</td>
-              <td class="col-model">IRASim</td>
+              <th class="col-model" scope="row">IRASim</th>
               <td class="col-bar" aria-hidden="true"><span class="bar"><span class="bar__fill"></span></span></td>
               <td class="col-score">44.85</td>
             </tr>
           </tbody>
         </table>
-      </div>
-
-      <div class="figure-grid">
-        <figure class="figure reveal">
-          <div class="figure__frame">
-            <img src="assets/web/fidelity.webp" alt="Fidelity comparison bars" width="1200" height="406" loading="lazy" />
-          </div>
-          <figcaption><span class="figure__label">Fig. 4</span> Matched fidelity comparison.</figcaption>
-        </figure>
-        <figure class="figure reveal" style="--delay: 90ms">
-          <div class="figure__frame">
-            <img src="assets/web/scaling.webp" alt="Scaling curve" width="1000" height="524" loading="lazy" />
-          </div>
-          <figcaption><span class="figure__label">Fig. 5</span> Held-out action loss versus audited window count.</figcaption>
-        </figure>
-      </div>
+      </section>
     </section>
 
     <section class="section section--authors" id="authors" aria-label="Authors">
@@ -359,8 +469,8 @@
 
   <footer class="site-footer">
     <div class="brand-row">
-      <a class="jd-mark" href="https://www.jd.com/" target="_blank" rel="noopener noreferrer" aria-label="JD">
-        <img src="assets/logos/jd.png" alt="JD" width="56" height="16" />
+      <a class="jd-mark" href="https://research.joyai.com" target="_blank" rel="noopener noreferrer" aria-label="Joy Future Academy / 京东探索研究院">
+        <img src="assets/logos/jd-dog.png" alt="" width="80" height="80" />
       </a>
       <a class="lab-mark lab-mark--footer" href="https://mmlab.hk/" target="_blank" rel="noopener noreferrer">
         <img src="assets/logos/HKU_MMLAB.png" alt="" width="22" height="20" />

@@ -3,42 +3,120 @@
     "id": "agibot",
     "src": "assets/videos/agibot.mp4",
     "poster": "assets/posters/agibot.webp",
-    "label": "AgiBot \u00b7 real robot",
-    "bytes": 815186
+    "label": "AgiBot 01",
+    "tag": "Real",
+    "bytes": 70242
+  },
+  {
+    "id": "agibot_2",
+    "src": "assets/videos/agibot_2.mp4",
+    "poster": "assets/posters/agibot_2.webp",
+    "label": "AgiBot 02",
+    "tag": "Real",
+    "bytes": 99118
   },
   {
     "id": "robocoin",
     "src": "assets/videos/robocoin.mp4",
     "poster": "assets/posters/robocoin.webp",
-    "label": "RoboCOIN \u00b7 real robot",
-    "bytes": 3164410
+    "label": "RoboCOIN 01",
+    "tag": "Real",
+    "bytes": 115863
+  },
+  {
+    "id": "robocoin_2",
+    "src": "assets/videos/robocoin_2.mp4",
+    "poster": "assets/posters/robocoin_2.webp",
+    "label": "RoboCOIN 02",
+    "tag": "Real",
+    "bytes": 79444
   },
   {
     "id": "galaxea",
     "src": "assets/videos/galaxea.mp4",
     "poster": "assets/posters/galaxea.webp",
-    "label": "Galaxea \u00b7 real robot",
-    "bytes": 889196
+    "label": "Galaxea",
+    "tag": "Real",
+    "bytes": 130206
   },
   {
     "id": "pick_bottles",
     "src": "assets/videos/pick_bottles.mp4",
     "poster": "assets/posters/pick_bottles.webp",
-    "label": "Pick dual bottles \u00b7 sim",
-    "bytes": 286479
+    "label": "Pick dual bottles",
+    "tag": "Sim",
+    "bytes": 21255
   },
   {
     "id": "place_shoes",
     "src": "assets/videos/place_shoes.mp4",
     "poster": "assets/posters/place_shoes.webp",
-    "label": "Place dual shoes \u00b7 sim",
-    "bytes": 486942
+    "label": "Place dual shoes",
+    "tag": "Sim",
+    "bytes": 16866
+  },
+  {
+    "id": "handover_mic",
+    "src": "assets/videos/handover_mic.mp4",
+    "poster": "assets/posters/handover_mic.webp",
+    "label": "Handover mic",
+    "tag": "Sim",
+    "bytes": 24158
+  },
+  {
+    "id": "blocks_ranking",
+    "src": "assets/videos/blocks_ranking.mp4",
+    "poster": "assets/posters/blocks_ranking.webp",
+    "label": "Blocks ranking",
+    "tag": "Sim",
+    "bytes": 19689
   },
   {
     "id": "stack_blocks",
     "src": "assets/videos/stack_blocks.mp4",
     "poster": "assets/posters/stack_blocks.webp",
-    "label": "Stack blocks \u00b7 sim",
-    "bytes": 750873
+    "label": "Stack blocks",
+    "tag": "Sim",
+    "bytes": 17841
+  },
+  {
+    "id": "egoverse_52",
+    "src": "assets/videos/egoverse_52.mp4",
+    "poster": "assets/posters/egoverse_52.webp",
+    "label": "EgoVerse 52",
+    "tag": "Ego",
+    "bytes": 76205
+  },
+  {
+    "id": "egoverse_55",
+    "src": "assets/videos/egoverse_55.mp4",
+    "poster": "assets/posters/egoverse_55.webp",
+    "label": "EgoVerse 55",
+    "tag": "Ego",
+    "bytes": 60605
+  },
+  {
+    "id": "ego4d_13",
+    "src": "assets/videos/ego4d_13.mp4",
+    "poster": "assets/posters/ego4d_13.webp",
+    "label": "Ego4D 13",
+    "tag": "Ego",
+    "bytes": 107634
+  },
+  {
+    "id": "ego4d_11",
+    "src": "assets/videos/ego4d_11.mp4",
+    "poster": "assets/posters/ego4d_11.webp",
+    "label": "Ego4D 11",
+    "tag": "Ego",
+    "bytes": 185264
+  },
+  {
+    "id": "action100m_69",
+    "src": "assets/videos/action100m_69.mp4",
+    "poster": "assets/posters/action100m_69.webp",
+    "label": "Action100M 69",
+    "tag": "Ego",
+    "bytes": 24180
   }
 ]
