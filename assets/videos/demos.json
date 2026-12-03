@@ -1,115 +1,75 @@
 [
   {
-    "id": "agibot",
-    "src": "assets/videos/agibot.mp4",
-    "poster": "assets/posters/agibot.webp",
-    "label": "AgiBot 01",
+    "id": "agibot_produce_bag",
+    "src": "assets/videos/agibot_produce_bag.mp4",
+    "poster": "assets/posters/agibot_produce_bag.webp",
+    "label": "AgiBot · produce bag",
     "tag": "Real",
-    "bytes": 70242
+    "bytes": 1498575
   },
   {
-    "id": "agibot_2",
-    "src": "assets/videos/agibot_2.mp4",
-    "poster": "assets/posters/agibot_2.webp",
-    "label": "AgiBot 02",
+    "id": "agibot_tray_kettle",
+    "src": "assets/videos/agibot_tray_kettle.mp4",
+    "poster": "assets/posters/agibot_tray_kettle.webp",
+    "label": "AgiBot · tray & kettle",
     "tag": "Real",
-    "bytes": 99118
+    "bytes": 1118751
   },
   {
-    "id": "robocoin",
-    "src": "assets/videos/robocoin.mp4",
-    "poster": "assets/posters/robocoin.webp",
-    "label": "RoboCOIN 01",
+    "id": "robocoin_fold_shirt",
+    "src": "assets/videos/robocoin_fold_shirt.mp4",
+    "poster": "assets/posters/robocoin_fold_shirt.webp",
+    "label": "RoboCOIN · fold shirt",
     "tag": "Real",
-    "bytes": 115863
+    "bytes": 866368
   },
   {
-    "id": "robocoin_2",
-    "src": "assets/videos/robocoin_2.mp4",
-    "poster": "assets/posters/robocoin_2.webp",
-    "label": "RoboCOIN 02",
+    "id": "galaxea_arrange_pillows",
+    "src": "assets/videos/galaxea_arrange_pillows.mp4",
+    "poster": "assets/posters/galaxea_arrange_pillows.webp",
+    "label": "Galaxea · arrange pillows",
     "tag": "Real",
-    "bytes": 79444
+    "bytes": 1345692
   },
   {
-    "id": "galaxea",
-    "src": "assets/videos/galaxea.mp4",
-    "poster": "assets/posters/galaxea.webp",
-    "label": "Galaxea",
+    "id": "galaxea_shoes_in_box",
+    "src": "assets/videos/galaxea_shoes_in_box.mp4",
+    "poster": "assets/posters/galaxea_shoes_in_box.webp",
+    "label": "Galaxea · shoes in box",
     "tag": "Real",
-    "bytes": 130206
+    "bytes": 1164270
   },
   {
-    "id": "pick_bottles",
-    "src": "assets/videos/pick_bottles.mp4",
-    "poster": "assets/posters/pick_bottles.webp",
-    "label": "Pick dual bottles",
-    "tag": "Sim",
-    "bytes": 21255
-  },
-  {
-    "id": "place_shoes",
-    "src": "assets/videos/place_shoes.mp4",
-    "poster": "assets/posters/place_shoes.webp",
-    "label": "Place dual shoes",
-    "tag": "Sim",
-    "bytes": 16866
-  },
-  {
-    "id": "handover_mic",
-    "src": "assets/videos/handover_mic.mp4",
-    "poster": "assets/posters/handover_mic.webp",
-    "label": "Handover mic",
-    "tag": "Sim",
-    "bytes": 24158
-  },
-  {
-    "id": "blocks_ranking",
-    "src": "assets/videos/blocks_ranking.mp4",
-    "poster": "assets/posters/blocks_ranking.webp",
-    "label": "Blocks ranking",
-    "tag": "Sim",
-    "bytes": 19689
-  },
-  {
-    "id": "stack_blocks",
-    "src": "assets/videos/stack_blocks.mp4",
-    "poster": "assets/posters/stack_blocks.webp",
-    "label": "Stack blocks",
-    "tag": "Sim",
-    "bytes": 17841
-  },
-  {
-    "id": "egoverse_52",
-    "src": "assets/videos/egoverse_52.mp4",
-    "poster": "assets/posters/egoverse_52.webp",
-    "label": "EgoVerse 52",
+    "id": "ego4d_28",
+    "src": "assets/videos/ego4d_28.mp4",
+    "poster": "assets/posters/ego4d_28.webp",
+    "label": "Ego4D 28",
     "tag": "Ego",
-    "bytes": 76205
+    "bytes": 2133419
   },
   {
-    "id": "egoverse_55",
-    "src": "assets/videos/egoverse_55.mp4",
-    "poster": "assets/posters/egoverse_55.webp",
-    "label": "EgoVerse 55",
+    "id": "ego4d_3",
+    "src": "assets/videos/ego4d_3.mp4",
+    "poster": "assets/posters/ego4d_3.webp",
+    "label": "Ego4D 3",
     "tag": "Ego",
-    "bytes": 60605
+    "bytes": 1603072
   },
   {
-    "id": "ego4d_13",
-    "src": "assets/videos/ego4d_13.mp4",
-    "poster": "assets/posters/ego4d_13.webp",
-    "label": "Ego4D 13",
+    "id": "ego4d_31",
+    "src": "assets/videos/ego4d_31.mp4",
+    "poster": "assets/posters/ego4d_31.webp",
+    "label": "Ego4D 31",
     "tag": "Ego",
-    "bytes": 107634
+    "bytes": 1753166
   },
   {
-    "id": "ego4d_11",
-    "src": "assets/videos/ego4d_11.mp4",
-    "poster": "assets/posters/ego4d_11.webp",
-    "label": "Ego4D 11",
+    "id": "ego4d_17",
+    "src": "assets/videos/ego4d_17.mp4",
+    "poster": "assets/posters/ego4d_17.webp",
+    "label": "Ego4D 17",
     "tag": "Ego",
-    "bytes": 185264
+    "bytes": 1014673
   },
   {
     "id": "action100m_69",
@@ -117,6 +77,6 @@
     "poster": "assets/posters/action100m_69.webp",
     "label": "Action100M 69",
     "tag": "Ego",
-    "bytes": 24180
+    "bytes": 541373
   }
 ]

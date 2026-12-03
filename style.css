@@ -361,7 +361,7 @@ a:hover { color: var(--jd-red); }
 }
 
 @media (min-width: 640px) {
-  .demo-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .demo-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
 @media (min-width: 900px) {
@@ -391,7 +391,7 @@ a:hover { color: var(--jd-red); }
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 416 / 240;
+  aspect-ratio: 640 / 368;
   border-radius: 2px;
   background: var(--stage);
 }
@@ -438,13 +438,10 @@ a:hover { color: var(--jd-red); }
   gap: 0.25rem;
   margin-top: 0.3rem;
   line-height: 1.25;
-  white-space: nowrap;
 }
 
 .demo__name {
   min-width: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
   font-size: clamp(0.75rem, 1.45vw, 0.91rem);
   font-weight: 600;
 }
