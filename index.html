@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Echo-RoboWorld · HKU-MMLab</title>
+  <title>Echo-RoboWorld</title>
   <meta name="description" content="Echo-RoboWorld: action-conditioned video world models as a generalist robotic data platform." />
   <meta property="og:title" content="Echo-RoboWorld" />
   <meta property="og:description" content="Action-conditioned video world models as a generalist robotic data platform." />
@@ -15,11 +15,18 @@
 <body>
   <header class="site-header">
     <div class="site-header__inner">
-      <a class="lab-mark" href="https://mmlab.hk/" target="_blank" rel="noopener noreferrer" aria-label="HKU-MMLab">
-        <img src="assets/logos/HKU_MMLAB.png" alt="" width="36" height="32" />
-        <img class="lab-mark__text" src="assets/logos/HKU_MMLAB_text.png" alt="HKU-MMLab" height="22" />
-      </a>
+      <div class="brand-row">
+        <a class="jd-mark" href="https://www.jd.com/" target="_blank" rel="noopener noreferrer" aria-label="JD">
+          <img src="assets/logos/jd.png" alt="JD" width="72" height="21" />
+        </a>
+        <span class="brand-sep" aria-hidden="true"></span>
+        <a class="lab-mark" href="https://mmlab.hk/" target="_blank" rel="noopener noreferrer" aria-label="HKU-MMLab">
+          <img src="assets/logos/HKU_MMLAB.png" alt="" width="28" height="25" />
+          <img class="lab-mark__text" src="assets/logos/HKU_MMLAB_text.png" alt="HKU-MMLab" height="18" />
+        </a>
+      </div>
       <nav class="site-nav" aria-label="Sections">
+        <a href="#demos">Demos</a>
         <a href="#overview">Overview</a>
         <a href="#method">Method</a>
         <a href="#results">Results</a>
@@ -47,14 +54,51 @@
       </div>
     </section>
 
-    <section class="strip-rail" aria-hidden="true">
-      <div class="strip-rail__track">
-        <img src="assets/web/pick_bottles.webp" alt="" />
-        <img src="assets/web/handover.webp" alt="" />
-        <img src="assets/web/stack_blocks.webp" alt="" />
-        <img src="assets/web/pick_bottles.webp" alt="" />
-        <img src="assets/web/handover.webp" alt="" />
-        <img src="assets/web/stack_blocks.webp" alt="" />
+    <section class="section" id="demos">
+      <div class="section__head">
+        <p class="kicker">Demos</p>
+        <h2>Action-conditioned rollouts</h2>
+        <p class="section__lede">
+          Curated open-loop H clips from the paper talk: three real-robot embodiments and three RoboTwin sim tasks. Motion relations are visible; task success is not claimed.
+        </p>
+      </div>
+      <div class="demo-grid">
+        <figure class="demo reveal">
+          <video controls playsinline preload="metadata" poster="assets/posters/agibot.webp" width="832" height="480">
+            <source src="assets/videos/agibot.mp4" type="video/mp4" />
+          </video>
+          <figcaption>AgiBot · real robot</figcaption>
+        </figure>
+        <figure class="demo reveal">
+          <video controls playsinline preload="metadata" poster="assets/posters/robocoin.webp" width="832" height="480">
+            <source src="assets/videos/robocoin.mp4" type="video/mp4" />
+          </video>
+          <figcaption>RoboCOIN · real robot</figcaption>
+        </figure>
+        <figure class="demo reveal">
+          <video controls playsinline preload="metadata" poster="assets/posters/galaxea.webp" width="832" height="480">
+            <source src="assets/videos/galaxea.mp4" type="video/mp4" />
+          </video>
+          <figcaption>Galaxea · real robot</figcaption>
+        </figure>
+        <figure class="demo reveal">
+          <video controls playsinline preload="metadata" poster="assets/posters/pick_bottles.webp" width="832" height="480">
+            <source src="assets/videos/pick_bottles.mp4" type="video/mp4" />
+          </video>
+          <figcaption>Pick dual bottles · sim</figcaption>
+        </figure>
+        <figure class="demo reveal">
+          <video controls playsinline preload="metadata" poster="assets/posters/place_shoes.webp" width="832" height="480">
+            <source src="assets/videos/place_shoes.mp4" type="video/mp4" />
+          </video>
+          <figcaption>Place dual shoes · sim</figcaption>
+        </figure>
+        <figure class="demo reveal">
+          <video controls playsinline preload="metadata" poster="assets/posters/stack_blocks.webp" width="832" height="480">
+            <source src="assets/videos/stack_blocks.mp4" type="video/mp4" />
+          </video>
+          <figcaption>Stack blocks · sim</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -132,10 +176,6 @@
     </section>
 
     <section class="section section--authors" id="authors">
-      <div class="section__head">
-        <p class="kicker">Authors</p>
-        <h2>HKU-MMLab with collaborators</h2>
-      </div>
       <p class="authors">
         Weiyang Jin<sup>1</sup>, Haoyu Wu<sup>1</sup>, Songchun Zhang<sup>2</sup>, Jun-hao Zhuang<sup>3</sup>,
         Yaowei Li<sup>3</sup>, Zihan Su<sup>3</sup>, Yuming Li<sup>1</sup>, Haoran Li<sup>3</sup>,
@@ -143,11 +183,11 @@
         Haoyang Huang<sup>3</sup>, Zeyue Xue<sup>3,*</sup>, Nan Duan<sup>3</sup>, Xihui Liu<sup>1</sup>
       </p>
       <p class="affils">
-        <span><sup>1</sup> The University of Hong Kong · HKU-MMLab</span>
+        <span><sup>1</sup> HKU</span>
         <span><sup>2</sup> HKUST</span>
         <span><sup>3</sup> Joy Future Academy, JD</span>
         <span><sup>4</sup> USTC</span>
-        <span><sup>5</sup> University of Michigan</span>
+        <span><sup>5</sup> UMich</span>
         <span><sup>6</sup> NTU</span>
         <span><sup>*</sup> Project Leader</span>
       </p>
@@ -175,11 +215,16 @@
   </main>
 
   <footer class="site-footer">
-    <a class="lab-mark lab-mark--footer" href="https://mmlab.hk/" target="_blank" rel="noopener noreferrer">
-      <img src="assets/logos/HKU_MMLAB.png" alt="" width="28" height="25" />
-      <span>HKU-MMLab</span>
-    </a>
-    <p>Echo-RoboWorld · private research preview</p>
+    <div class="brand-row">
+      <a class="jd-mark" href="https://www.jd.com/" target="_blank" rel="noopener noreferrer" aria-label="JD">
+        <img src="assets/logos/jd.png" alt="JD" width="56" height="16" />
+      </a>
+      <a class="lab-mark lab-mark--footer" href="https://mmlab.hk/" target="_blank" rel="noopener noreferrer">
+        <img src="assets/logos/HKU_MMLAB.png" alt="" width="22" height="20" />
+        <span>HKU-MMLab</span>
+      </a>
+    </div>
+    <p>Echo-RoboWorld</p>
   </footer>
 
   <script src="main.js"></script>

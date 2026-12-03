@@ -1,0 +1,44 @@
+[
+  {
+    "id": "agibot",
+    "src": "assets/videos/agibot.mp4",
+    "poster": "assets/posters/agibot.webp",
+    "label": "AgiBot \u00b7 real robot",
+    "bytes": 815186
+  },
+  {
+    "id": "robocoin",
+    "src": "assets/videos/robocoin.mp4",
+    "poster": "assets/posters/robocoin.webp",
+    "label": "RoboCOIN \u00b7 real robot",
+    "bytes": 3164410
+  },
+  {
+    "id": "galaxea",
+    "src": "assets/videos/galaxea.mp4",
+    "poster": "assets/posters/galaxea.webp",
+    "label": "Galaxea \u00b7 real robot",
+    "bytes": 889196
+  },
+  {
+    "id": "pick_bottles",
+    "src": "assets/videos/pick_bottles.mp4",
+    "poster": "assets/posters/pick_bottles.webp",
+    "label": "Pick dual bottles \u00b7 sim",
+    "bytes": 286479
+  },
+  {
+    "id": "place_shoes",
+    "src": "assets/videos/place_shoes.mp4",
+    "poster": "assets/posters/place_shoes.webp",
+    "label": "Place dual shoes \u00b7 sim",
+    "bytes": 486942
+  },
+  {
+    "id": "stack_blocks",
+    "src": "assets/videos/stack_blocks.mp4",
+    "poster": "assets/posters/stack_blocks.webp",
+    "label": "Stack blocks \u00b7 sim",
+    "bytes": 750873
+  }
+]
