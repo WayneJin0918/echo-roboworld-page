@@ -23,6 +23,33 @@
     revealNodes.forEach((node) => revealObserver.observe(node));
   }
 
+  document.querySelectorAll(".demo-group").forEach((group) => {
+    const clips = Array.from(group.querySelectorAll(".demo"));
+    const selector = document.createElement("div");
+    selector.className = "demo-selector";
+    selector.setAttribute("role", "group");
+    selector.setAttribute("aria-labelledby", group.getAttribute("aria-labelledby"));
+    group.querySelector(".demo-group__bar").append(selector);
+
+    clips.forEach((clip, index) => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.textContent = clip.querySelector("figcaption").textContent.trim();
+      button.setAttribute("aria-pressed", String(index === 0));
+      clip.hidden = index !== 0;
+      button.addEventListener("click", () => {
+        clips.forEach((item, i) => {
+          item.hidden = i !== index;
+          selector.children[i].setAttribute("aria-pressed", String(i === index));
+          if (item.hidden) item.querySelector("video").pause();
+        });
+        if (!reducedMotion) clip.querySelector("video").play().catch(() => {});
+      });
+      selector.append(button);
+    });
+    group.classList.add("demo-group--interactive");
+  });
+
   const stages = document.querySelectorAll("[data-demo-stage]");
   stages.forEach((stage) => {
     const video = stage.querySelector("video");
