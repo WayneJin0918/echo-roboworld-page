@@ -2,6 +2,9 @@
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
 
+  const heroVideo = document.querySelector(".hero__video");
+  if (heroVideo && !reducedMotion) heroVideo.play().catch(() => {});
+
   // 1. Scroll reveal
   const revealNodes = document.querySelectorAll(".reveal");
   if (!revealNodes.length || !("IntersectionObserver" in window) || reducedMotion) {
