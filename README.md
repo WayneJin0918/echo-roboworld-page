@@ -1,17 +1,36 @@
-# Echo-RoboWorld project page
+<div align="center">
 
-Static project page for Echo-RoboWorld, with demo clips and native benchmark charts.
+# Echo-RoboWorld · Project Page
 
-- [Project website](https://waynejin0918.github.io/echo-roboworld-page/)
-- [Inference code](https://github.com/WayneJin0918/Echo-RoboWorld)
-- [Model weights](https://huggingface.co/Wayne-King/Echo-RoboWorld-Base) (access restricted)
+**Action-Conditioned Video World Model as a Generalist Robotic Data Platform**
 
-Local preview from the website repository root:
+[![Live Website](https://img.shields.io/badge/Live-Project%20Page-da291c?style=for-the-badge&logo=googlechrome&logoColor=white)](https://waynejin0918.github.io/echo-roboworld-page/)
+[![GitHub Code](https://img.shields.io/badge/GitHub-Inference%20Code-0f172a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/WayneJin0918/Echo-RoboWorld)
+[![HuggingFace](https://img.shields.io/badge/HuggingFace-Weights%20(Restricted)-ffb000?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/Wayne-King/Echo-RoboWorld-Base)
+
+<img src="assets/web/overview.webp" alt="Echo-RoboWorld platform overview" width="880">
+
+</div>
+
+---
+
+Static GitHub Pages source for the **Echo-RoboWorld** project website, featuring:
+
+- **Opening showcase & interactive demo filmstrips** for real-robot head-camera rollouts (`AgiBot`, `RoboCOIN`, `Galaxea`) and `5.3 s` human egocentric futures (`Ego4D`).
+- **Click-to-zoom platform figures** (`overview.webp`, `control.webp`, `platform.webp`, `gallery.webp`).
+- **Native SVG result visualizations** for matched AgiBot fidelity, Mixture-H pretraining scaling (`10k → 982k`), RoboTwin head-substitution SFT (`+52` clean Elo at 20% H), WorldArena Track-1, and ERWBench (`2.0-rsi5`).
+
+## Local Preview
 
 ```bash
-python3 -m http.server 8765 --bind localhost
+python3 -m http.server 8765 --bind 127.0.0.1
 ```
 
-The demo cards in `index.html` work without a server. When updating them, keep `assets/videos/demos.json` and the corresponding MP4 and WebP files in sync.
+Then open `http://127.0.0.1:8765`.
 
-GitHub Pages publishes the repository root on `main`.
+## Repository Layout
+
+- `index.html`, `style.css`, `main.js` — zero-build static site served directly from `main` via GitHub Pages.
+- `assets/videos/` & `assets/posters/` — demo MP4s, WebP posters, and `demos.json` manifest.
+- `assets/web/` — WebP exports of paper figures (`overview.webp`, `control.webp`, `platform.webp`, `gallery.webp`).
+- `assets/logos/` — Joy Future Academy (JD) and HKU-MMLab marks.
