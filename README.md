@@ -16,9 +16,9 @@
 
 Static GitHub Pages source for the **Echo-RoboWorld** project website, featuring:
 
-- **Opening showcase & interactive demo filmstrips** for real-robot head-camera rollouts (`AgiBot`, `RoboCOIN`, `Galaxea`) and `5.3 s` human egocentric futures (`Ego4D`).
+- **Opening showcase & compact demo grids** for real-robot head-camera rollouts (`AgiBot`, `RoboCOIN`, `Galaxea`) and `5.3 s` human egocentric futures (`Ego4D`).
 - **Click-to-zoom platform figures** (`overview.webp`, `control.webp`, `platform.webp`, `gallery.webp`).
-- **Native SVG result visualizations** for matched AgiBot fidelity, Mixture-H pretraining scaling (`10k → 982k`), RoboTwin head-substitution SFT (`+52` clean Elo at 20% H), WorldArena Track-1, and ERWBench (`2.0-rsi5`).
+- **Native SVG result visualizations** for matched AgiBot fidelity, Mixture-H pretraining scaling (`10k → 982k`), RoboTwin head-substitution SFT (`+52` clean Elo at 20% H), WorldArena Track-1, and ERWBench.
 
 ## Local Preview
 
