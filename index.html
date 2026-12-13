@@ -129,18 +129,18 @@
         <div class="kpi-strip" aria-label="Headline quantitative highlights">
           <article class="kpi">
             <p class="kpi__value">75.32</p>
-            <p class="kpi__label">ERWBench Overall (#1)</p>
+            <p class="kpi__label">ERWBench Overall</p>
             <p class="kpi__meta">vs. 71.55 Cosmos 3 Nano &middot; 58.79 DreamDojo</p>
           </article>
           <article class="kpi">
             <p class="kpi__value">&minus;69.5%</p>
             <p class="kpi__label">Held-Out Action Loss</p>
-            <p class="kpi__meta">10k &rarr; 982k audited Mixture-H windows</p>
+            <p class="kpi__meta">Scaling 10k &rarr; 982k audited windows</p>
           </article>
           <article class="kpi">
             <p class="kpi__value">+1.36 dB</p>
             <p class="kpi__label">Matched AgiBot PSNR</p>
-            <p class="kpi__meta">SSIM +0.109 &middot; LPIPS &minus;0.065 vs. FL2VA</p>
+            <p class="kpi__meta">SSIM +0.109 &middot; LPIPS &minus;0.065</p>
           </article>
           <article class="kpi">
             <p class="kpi__value">+52 Elo</p>
@@ -163,17 +163,13 @@
       <div class="demo-stack">
         <section class="demo-showcase" aria-labelledby="demos-real">
           <div class="demo-showcase__head">
-            <div>
-              <p class="demo-showcase__eyebrow">Bimanual Head-Camera Control</p>
-              <h3 class="demo-showcase__title" id="demos-real">Real-robot open-loop rollouts</h3>
-            </div>
-            <p class="demo-showcase__desc">Both arms follow projected end-effector targets across AgiBot, RoboCOIN, and Galaxea.</p>
+            <h3 class="demo-showcase__title" id="demos-real">Robot rollouts</h3>
+            <p class="demo-showcase__desc">Bimanual head-camera rollouts across AgiBot, RoboCOIN, and Galaxea.</p>
           </div>
 
           <div class="demo-grid">
             <figure class="demo">
               <div class="demo__stage" data-demo-stage>
-                <span class="demo__tag">AgiBot</span>
                 <video class="demo__video" src="assets/videos/agibot_produce_bag.mp4" poster="assets/posters/agibot_produce_bag.webp" width="640" height="368" preload="none" playsinline muted loop controls></video>
                 <button type="button" class="demo__play" aria-label="Play AgiBot · produce bag" hidden></button>
               </div>
@@ -181,7 +177,6 @@
             </figure>
             <figure class="demo">
               <div class="demo__stage" data-demo-stage>
-                <span class="demo__tag">AgiBot</span>
                 <video class="demo__video" src="assets/videos/agibot_tray_kettle.mp4" poster="assets/posters/agibot_tray_kettle.webp" width="640" height="368" preload="none" playsinline muted loop controls></video>
                 <button type="button" class="demo__play" aria-label="Play AgiBot · tray &amp; kettle" hidden></button>
               </div>
@@ -189,7 +184,6 @@
             </figure>
             <figure class="demo">
               <div class="demo__stage" data-demo-stage>
-                <span class="demo__tag">RoboCOIN</span>
                 <video class="demo__video" src="assets/videos/robocoin_fold_shirt.mp4" poster="assets/posters/robocoin_fold_shirt.webp" width="640" height="368" preload="none" playsinline muted loop controls></video>
                 <button type="button" class="demo__play" aria-label="Play RoboCOIN · fold shirt" hidden></button>
               </div>
@@ -197,7 +191,6 @@
             </figure>
             <figure class="demo">
               <div class="demo__stage" data-demo-stage>
-                <span class="demo__tag">Galaxea</span>
                 <video class="demo__video" src="assets/videos/galaxea_arrange_pillows.mp4" poster="assets/posters/galaxea_arrange_pillows.webp" width="640" height="368" preload="none" playsinline muted loop controls></video>
                 <button type="button" class="demo__play" aria-label="Play Galaxea · arrange pillows" hidden></button>
               </div>
@@ -205,7 +198,6 @@
             </figure>
             <figure class="demo">
               <div class="demo__stage" data-demo-stage>
-                <span class="demo__tag">Galaxea</span>
                 <video class="demo__video" src="assets/videos/galaxea_shoes_in_box.mp4" poster="assets/posters/galaxea_shoes_in_box.webp" width="640" height="368" preload="none" playsinline muted loop controls></video>
                 <button type="button" class="demo__play" aria-label="Play Galaxea · shoes in box" hidden></button>
               </div>
@@ -216,53 +208,45 @@
 
         <section class="demo-showcase" aria-labelledby="demos-ego">
           <div class="demo-showcase__head">
-            <div>
-              <p class="demo-showcase__eyebrow">First-Person Human Motion</p>
-              <h3 class="demo-showcase__title" id="demos-ego">Human egocentric rollouts (5.3 s)</h3>
-            </div>
-            <p class="demo-showcase__desc">Generated from a single Ego4D first-person frame (158 frames, 5.3 s).</p>
+            <h3 class="demo-showcase__title" id="demos-ego">Human egocentric</h3>
+            <p class="demo-showcase__desc">First-person rollouts generated from a single Ego4D frame.</p>
           </div>
 
           <div class="demo-grid">
             <figure class="demo">
               <div class="demo__stage" data-demo-stage>
-                <span class="demo__tag">5.3 s</span>
                 <video class="demo__video" src="assets/videos/ego4d_28.mp4" poster="assets/posters/ego4d_28.webp" width="640" height="368" preload="none" playsinline muted loop controls></video>
-                <button type="button" class="demo__play" aria-label="Play Ego4D #28" hidden></button>
+                <button type="button" class="demo__play" aria-label="Play Ego4D 28" hidden></button>
               </div>
-              <figcaption class="demo__caption"><span class="demo__name">Ego4D #28 &middot; Steering</span></figcaption>
+              <figcaption class="demo__caption"><span class="demo__name">Ego4D 28</span></figcaption>
             </figure>
             <figure class="demo">
               <div class="demo__stage" data-demo-stage>
-                <span class="demo__tag">5.3 s</span>
                 <video class="demo__video" src="assets/videos/ego4d_3.mp4" poster="assets/posters/ego4d_3.webp" width="640" height="368" preload="none" playsinline muted loop controls></video>
-                <button type="button" class="demo__play" aria-label="Play Ego4D #3" hidden></button>
+                <button type="button" class="demo__play" aria-label="Play Ego4D 3" hidden></button>
               </div>
-              <figcaption class="demo__caption"><span class="demo__name">Ego4D #3 &middot; Door &amp; cab</span></figcaption>
+              <figcaption class="demo__caption"><span class="demo__name">Ego4D 3</span></figcaption>
             </figure>
             <figure class="demo">
               <div class="demo__stage" data-demo-stage>
-                <span class="demo__tag">5.3 s</span>
                 <video class="demo__video" src="assets/videos/ego4d_31.mp4" poster="assets/posters/ego4d_31.webp" width="640" height="368" preload="none" playsinline muted loop controls></video>
-                <button type="button" class="demo__play" aria-label="Play Ego4D #31" hidden></button>
+                <button type="button" class="demo__play" aria-label="Play Ego4D 31" hidden></button>
               </div>
-              <figcaption class="demo__caption"><span class="demo__name">Ego4D #31 &middot; Wheel grip</span></figcaption>
+              <figcaption class="demo__caption"><span class="demo__name">Ego4D 31</span></figcaption>
             </figure>
             <figure class="demo">
               <div class="demo__stage" data-demo-stage>
-                <span class="demo__tag">5.3 s</span>
                 <video class="demo__video" src="assets/videos/ego4d_17.mp4" poster="assets/posters/ego4d_17.webp" width="640" height="368" preload="none" playsinline muted loop controls></video>
-                <button type="button" class="demo__play" aria-label="Play Ego4D #17" hidden></button>
+                <button type="button" class="demo__play" aria-label="Play Ego4D 17" hidden></button>
               </div>
-              <figcaption class="demo__caption"><span class="demo__name">Ego4D #17 &middot; Handover</span></figcaption>
+              <figcaption class="demo__caption"><span class="demo__name">Ego4D 17</span></figcaption>
             </figure>
             <figure class="demo">
               <div class="demo__stage" data-demo-stage>
-                <span class="demo__tag">5.3 s</span>
                 <video class="demo__video" src="assets/videos/ego4d_14.mp4" poster="assets/posters/ego4d_14.webp" width="640" height="368" preload="none" playsinline muted loop controls></video>
-                <button type="button" class="demo__play" aria-label="Play Ego4D #14" hidden></button>
+                <button type="button" class="demo__play" aria-label="Play Ego4D 14" hidden></button>
               </div>
-              <figcaption class="demo__caption"><span class="demo__name">Ego4D #14 &middot; Cab reach</span></figcaption>
+              <figcaption class="demo__caption"><span class="demo__name">Ego4D 14</span></figcaption>
             </figure>
           </div>
         </section>
@@ -539,7 +523,7 @@
         <div class="result-card__head">
           <p class="result-card__eyebrow">Open I2V Comparison</p>
           <h3 class="result-card__title" id="worldarena-title">WorldArena Track-1</h3>
-          <p class="result-card__sub">Eight shared scenes &middot; Paired futures from 0.1 to 2.4 s.</p>
+          <p class="result-card__sub">Comparison against open image-to-video baselines.</p>
         </div>
         <div class="board__scroll" role="region" aria-labelledby="worldarena-title" tabindex="0">
           <table aria-labelledby="worldarena-title" aria-describedby="worldarena-note">
@@ -589,9 +573,9 @@
 
       <section class="result-card board board--erwbench" id="erwbench" aria-labelledby="erwbench-title">
         <div class="result-card__head">
-          <p class="result-card__eyebrow">Matched 5 s &middot; N = 50</p>
+          <p class="result-card__eyebrow">Benchmark</p>
           <h3 class="result-card__title" id="erwbench-title">ERWBench Overall</h3>
-          <p class="result-card__sub">Motion-focused evaluation: 30% Fidelity + 50% Temporal + 20% Endpoint (Sharpness reported separately).</p>
+          <p class="result-card__sub">Motion-focused evaluation across fidelity, temporal consistency, and endpoint alignment.</p>
         </div>
         <div class="board__scroll" role="region" aria-labelledby="erwbench-title" tabindex="0">
           <table aria-labelledby="erwbench-title" aria-describedby="erwbench-note">
@@ -679,7 +663,7 @@
           </table>
         </div>
         <p class="board__note" id="erwbench-note">
-          Matched 50-case evaluation with mixed input settings (action-conditioned vs. open I2V). Echo-RoboWorld wins 40/50 cases over Cosmos 3 Nano.
+          Mixed-input comparison (action-conditioned models vs. open I2V baselines).
         </p>
         <p class="board__scroll-hint">Scroll horizontally for all metrics &rarr;</p>
       </section>
