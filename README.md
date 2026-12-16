@@ -7,7 +7,8 @@
 [![arXiv](https://img.shields.io/badge/arXiv-2612.18985-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.18985)
 [![Live Website](https://img.shields.io/badge/Live-Project%20Page-da291c?style=for-the-badge&logo=googlechrome&logoColor=white)](https://waynejin0918.github.io/echo-roboworld-page/)
 [![GitHub Code](https://img.shields.io/badge/GitHub-Inference%20Code-0f172a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/WayneJin0918/Echo-RoboWorld)
-[![HuggingFace](https://img.shields.io/badge/HuggingFace-Weights%20(Restricted)-ffb000?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/Wayne-King/Echo-RoboWorld-Base)
+[![HuggingFace](https://img.shields.io/badge/HuggingFace-Model%20Weights-ffb000?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/Wayne-King/Echo-RoboWorld-Base)
+[![ERWBench](https://img.shields.io/badge/HuggingFace-ERWBench-ffb000?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/datasets/Wayne-King/ERWBench)
 
 <img src="assets/web/overview.webp" alt="Echo-RoboWorld platform overview" width="880">
 
